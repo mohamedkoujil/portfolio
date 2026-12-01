@@ -217,8 +217,10 @@ summary:focus-visible {
 }
 
 .text-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
   border-bottom: 1px solid #b5b9b0;
-  padding-block: 8px;
 }
 
 .hero-meta {
@@ -450,6 +452,9 @@ summary:focus-visible {
   z-index: 1;
   right: 15px;
   bottom: 15px;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
   padding: 10px 12px;
   background: var(--ink);
   color: white;
@@ -615,7 +620,7 @@ summary:focus-visible {
 
 .project-actions a {
   display: inline-flex;
-  min-height: 36px;
+  min-height: 44px;
   align-items: center;
   gap: 9px;
   padding: 0 11px;
@@ -764,8 +769,9 @@ summary:focus-visible {
 }
 
 .contact-link {
-  display: inline-block;
-  padding-bottom: 8px;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
   border-bottom: 1px solid #aeb3a8;
   font-size: 13px;
   font-weight: 700;
@@ -790,6 +796,9 @@ summary:focus-visible {
 }
 
 .site-footer > a:last-child {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
   font-weight: 700;
 }
 
